@@ -43,15 +43,6 @@
 
 ---
 
-### GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=aarabouahiba-gif&show_icons=true&theme=default&hide_title=false" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarabouahiba-gif&layout=compact" width="48%" />
-</p>
-
----
-
 ### Get in Touch
 
 <p align="left">
