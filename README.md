@@ -19,7 +19,7 @@
 
 - Student in **Computer Engineering and Artificial Intelligence**
 - Passionate about **Data Science**, **Data Analysis**, and **Machine Learning**
-- Internship at **3LM Solutions** — developed an AI Matching Agent (Python, FastAPI, Pydantic)
+- Internship at **3LM Solutions** - developed an AI Matching Agent (Python, FastAPI, Pydantic)
 - Currently learning: NumPy, Pandas, scikit-learn
 - Feel free to reach out about my Data / AI projects
 
