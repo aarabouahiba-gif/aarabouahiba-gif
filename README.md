@@ -1,61 +1,63 @@
-<h1 align="center">Hi, I'm Ouahiba 👋</h1>
+# Hi, I'm Ouahiba Aarab 👋
 
-<p align="center">
-  Computer Engineering & AI Student | Data Science & Data Analysis
-</p>
+Computer Engineering Student — Software Development & AI
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ouahiba-aarab-385aa02aa/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:aarabouahiba@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+💻 Building full-stack web applications with Django REST Framework and React.js
+🤖 Exploring Machine Learning: image classification, neural networks (MLP)
+🐳 Comfortable with containerized architectures (Docker, Docker Compose)
+🚀 Looking for opportunities in Data Analysis, AI, and Full-Stack Development
+
+## Experience
 
 ---
 
-### 🚀 About Me
+**AI Matching Agent** — 3LM Solutions (Remote Internship, 2026)
+Designed a scoring algorithm to match offers and requests on an international
+import/export platform, exposed through a FastAPI REST service.
 
-- 🎓 Student in **Computer Engineering and Artificial Intelligence**
-- 🔍 Passionate about **Data Science**, **Data Analysis**, and **Machine Learning**
-- 💼 Internship at **3LM Solutions** — developed an AI Matching Agent (Python, FastAPI, Pydantic)
-- 🌱 Currently learning: NumPy, Pandas, scikit-learn
-- 💬 Feel free to reach out about my Data / AI projects
+## Projects
 
 ---
 
-### 🛠️ Tech Stack
+**ResidLink** — Student housing & roommate platform
+Full-stack web application for publishing and managing student housing listings.
+Secure REST API (Django REST Framework), React.js interface, JWT authentication,
+media handling, and frontend/backend communication.
+`Django REST Framework` `React.js` `SQLite` `JWT` `Git` `Vite`
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</p>
+**Multi-container Architecture with Docker**
+Deployed a Node.js application connected to Redis in a multi-container architecture.
+Inter-container communication, volume-based persistence, service orchestration.
+`Docker` `Docker Compose` `Node.js` `Express.js` `Redis`
 
----
+**Handwritten Digit Recognition with Machine Learning**
+Built and trained multilayer perceptron (MLP) neural networks for MNIST image
+classification, comparing performance between Scikit-learn and TensorFlow.
+`Python` `Scikit-learn` `TensorFlow` `NumPy` `Jupyter Notebook`
 
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=aarabouahiba-gif&show_icons=true&theme=default&hide_title=false" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aarabouahiba-gif&layout=compact" width="48%" />
-</p>
+## Tech Stack
 
 ---
 
-### 📫 Get in Touch
+![PYTHON](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![DJANGO](https://img.shields.io/badge/DJANGO-092E20?style=for-the-badge&logo=django&logoColor=white)
+![REACT](https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FASTAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![DOCKER](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![SCIKIT--LEARN](https://img.shields.io/badge/SCIKIT--LEARN-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TENSORFLOW](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![GIT](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/ouahiba-aarab-385aa02aa/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:aarabouahiba@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+## GitHub Stats
+
+---
+
+<img src="https://github-readme-stats.vercel.app/api?username=aarabouahiba-gif&show_icons=true&theme=default&hide_title=true&hide_border=true&hide_rank=true" width="60%" />
+
+## Socials
+
+---
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ouahiba-aarab-385aa02aa/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aarabouahiba@gmail.com)
