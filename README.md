@@ -1,55 +1,85 @@
-<h1 align="center">Hi, I'm Ouahiba AARAB 👋</h1>
+
+<h1 align="center">Ouahiba AARAB</h1>
+
+<h3 align="center">
+  Computer Engineering Student · Software & AI Enthusiast
+</h3>
 
 <p align="center">
-  Computer Engineering & AI Student | Data Science & ML
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-26354A?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-Contact-26354A?style=flat-square&logo=gmail&logoColor=white" />
+  </a>
 </p>
+
+---
+
+### ABOUT ME
+
+Computer Engineering student interested in building useful software solutions and exploring Artificial Intelligence.
+
+- Currently developing my skills in Software Engineering and Data Science.
+- Completed an internship at **3LM Solutions**, working on an AI Matching Agent.
+- Interested in Python, Data Analysis and Machine Learning.
+- Always curious, learning and exploring new technologies.
+
+---
+
+### TECHNOLOGIES & TOOLS
+
+**Programming**
+
+<p>
+  <img src="https://img.shields.io/badge/Python-34495E?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-34495E?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-34495E?style=flat-square&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-34495E?style=flat-square&logo=mysql&logoColor=white" />
+</p>
+
+**Data Science & AI**
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-65558F?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-65558F?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-65558F?style=flat-square&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--learn-65558F?style=flat-square&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-65558F?style=flat-square&logo=tensorflow&logoColor=white" />
+</p>
+
+**Frameworks & Tools**
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-287D72?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pydantic-287D72?style=flat-square&logo=pydantic&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-287D72?style=flat-square&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-287D72?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-287D72?style=flat-square&logo=github&logoColor=white" />
+</p>
+
+---
+
+### FEATURED PROJECT
+
+**AI Matching Agent**
+
+An intelligent matching application developed during my internship at 3LM Solutions.
+
+*Python · FastAPI · Pydantic*
+
+---
+
+### GITHUB ACTIVITY
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ouahiba-aarab-385aa02aa/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:aarabouahiba@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&title_color=65558F&icon_color=65558F&text_color=34495E&bg_color=FFFFFF" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&title_color=65558F&text_color=34495E&bg_color=FFFFFF" />
 </p>
 
 ---
 
-### About Me
-
-- Student in **Computer Engineering and Artificial Intelligence**
-- Passionate about **Data Science**, **Data Analysis**, and **Machine Learning**
-- Internship at **3LM Solutions** - developed an AI Matching Agent (Python, FastAPI, Pydantic)
-- Currently learning: NumPy, Pandas, scikit-learn
-- Feel free to reach out about my Data / AI projects
-
----
-
-### Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<p align="center">
+  <sub>Building knowledge. Creating solutions. Growing every day.</sub>
 </p>
 
----
-
-### Get in Touch
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/ouahiba-aarab-385aa02aa/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:aarabouahiba@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
